@@ -1,0 +1,4 @@
+USE woodpecker;
+-- Run ONCE. Adds callback requests + newsletter subscribers.
+CREATE TABLE callbacks(id INT AUTO_INCREMENT PRIMARY KEY,name VARCHAR(80),phone VARCHAR(20),topic VARCHAR(40),message TEXT,done TINYINT DEFAULT 0,created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE subscribers(id INT AUTO_INCREMENT PRIMARY KEY,email VARCHAR(120) UNIQUE,created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP);
